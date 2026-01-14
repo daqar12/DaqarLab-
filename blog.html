@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaqarLab | Articles</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="glass">
+        <div class="container nav-content">
+            <a href="index.html" class="logo text-gradient">DaqarLab</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="nav-actions">
+                <button class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="section container">
+            <div class="section-title">
+                <h1>Blog Archives</h1>
+                <p>Discover articles on code, design, and developer life.</p>
+            </div>
+
+            <div class="blog-filters">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search articles...">
+                </div>
+                <div class="category-pills">
+                    <button class="pill active">All</button>
+                    <button class="pill">Web Design</button>
+                    <button class="pill">JavaScript</button>
+                    <button class="pill">UI/UX</button>
+                    <button class="pill">Career</button>
+                </div>
+                <div class="sort-dropdown">
+                    <select>
+                        <option>Latest</option>
+                        <option>Oldest</option>
+                        <option>Popular</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <section class="container section">
+            <div class="grid" id="blog-grid">
+                <!-- Blog cards will be injected by JS or hardcoded for now -->
+                <!-- Same cards as home for consistency, but more logic later -->
+            </div>
+
+            <div class="pagination">
+                <button class="btn btn-outline" disabled><i class="fas fa-chevron-left"></i> Previous</button>
+                <div class="page-numbers">
+                    <span class="active">1</span>
+                    <span>2</span>
+                    <span>3</span>
+                </div>
+                <button class="btn btn-outline">Next <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="index.html" class="logo text-gradient">DaqarLab</a>
+                <p class="copyright">© 2026 DaqarLab. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/blog.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaqarLab | Get In Touch</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="glass">
+        <div class="container nav-content">
+            <a href="index.html" class="logo text-gradient">DaqarLab</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="nav-actions">
+                <button class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container section">
+        <div style="max-width: 600px; margin: 0 auto;">
+            <header class="section-title" style="text-align: center; margin-bottom: 3rem;">
+                <h1>Get In Touch</h1>
+                <p>Have a question or want to work together? Drop me a message below.</p>
+            </header>
+
+            <form id="contact-form" class="glass" style="padding: 2.5rem; border-radius: var(--radius);">
+                <div class="form-group" style="margin-bottom: 1.5rem;">
+                    <label style="display: block; margin-bottom:0.5rem; font-weight:600;">Full Name</label>
+                    <input type="text" id="name" required
+                        style="width:100%; padding:0.75rem; border-radius:var(--radius); border:1px solid var(--border); background:var(--bg-body); color:var(--text-main);">
+                </div>
+                <div class="form-group" style="margin-bottom: 1.5rem;">
+                    <label style="display: block; margin-bottom:0.5rem; font-weight:600;">Email Address</label>
+                    <input type="email" id="email" required
+                        style="width:100%; padding:0.75rem; border-radius:var(--radius); border:1px solid var(--border); background:var(--bg-body); color:var(--text-main);">
+                </div>
+                <div class="form-group" style="margin-bottom: 2rem;">
+                    <label style="display: block; margin-bottom:0.5rem; font-weight:600;">Message</label>
+                    <textarea id="message" rows="5" required
+                        style="width:100%; padding:0.75rem; border-radius:var(--radius); border:1px solid var(--border); background:var(--bg-body); color:var(--text-main);"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send
+                    Message</button>
+            </form>
+            <div id="form-feedback" style="margin-top: 1.5rem; text-align: center; display: none;"></div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="index.html" class="logo text-gradient">DaqarLab</a>
+                <p class="copyright">© 2026 DaqarLab. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        const contactForm = document.getElementById('contact-form');
+        const feedback = document.getElementById('form-feedback');
+
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                feedback.style.display = 'block';
+                feedback.innerHTML = '<span style="color: #10b981;"><i class="fas fa-check-circle"></i> Message sent successfully! I will get back to you soon.</span>';
+                contactForm.reset();
+            });
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaqarLab | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="glass">
+        <div class="container nav-content">
+            <a href="index.html" class="logo text-gradient">DaqarLab</a>
+
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+
+            <div class="nav-actions">
+                <button class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero glass">
+            <div class="container hero-content">
+                <header>
+                    <h1 class="text-gradient">Design. Code. Create.</h1>
+                    <p>Exploring the intersection of modern web development and beautiful user experiences. Welcome to
+                        my digital workspace.</p>
+                </header>
+                <div class="hero-btns">
+                    <a href="blog.html" class="btn btn-primary">Read Blog <i class="fas fa-arrow-right"></i></a>
+                    <a href="about.html" class="btn btn-outline">About Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Posts -->
+        <section class="section container">
+            <div class="section-header">
+                <div class="section-title">
+                    <h2>Latest Stories</h2>
+                    <p>Fresh insights from the world of technology.</p>
+                </div>
+                <a href="blog.html" class="btn btn-outline">View All <i class="fas fa-grid-2"></i></a>
+            </div>
+
+            <div class="grid">
+                <!-- Blog Card 1 -->
+                <article class="blog-card">
+                    <div class="card-img">
+                        <span class="card-tag">Web Design</span>
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800"
+                            alt="Post 1">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span><i class="far fa-calendar"></i> Jan 12, 2026</span>
+                            <span><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h3>Mastering CSS Grid: The Ultimate Guide</h3>
+                        <p>Learn how to build complex, responsive layouts with ease using modern CSS Grid techniques...
+                        </p>
+                        <div class="card-footer">
+                            <a href="post.html" class="read-more">Read More <i class="fas fa-chevron-right"></i></a>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Card 2 -->
+                <article class="blog-card">
+                    <div class="card-img">
+                        <span class="card-tag">JavaScript</span>
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800"
+                            alt="Post 2">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span><i class="far fa-calendar"></i> Jan 10, 2026</span>
+                            <span><i class="far fa-clock"></i> 8 min read</span>
+                        </div>
+                        <h3>Async/Await: Tips & Tricks</h3>
+                        <p>Deep dive into asynchronous JavaScript and how to handle complex API flows efficiently within
+                            your apps.</p>
+                        <div class="card-footer">
+                            <a href="post.html" class="read-more">Read More <i class="fas fa-chevron-right"></i></a>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Card 3 -->
+                <article class="blog-card">
+                    <div class="card-img">
+                        <span class="card-tag">Career</span>
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800"
+                            alt="Post 3">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span><i class="far fa-calendar"></i> Jan 08, 2026</span>
+                            <span><i class="far fa-clock"></i> 4 min read</span>
+                        </div>
+                        <h3>Breaking Into Tech in 2026</h3>
+                        <p>What skills should you focus on this year to land your dream job as a frontend developer?
+                            Here is my take.</p>
+                        <div class="card-footer">
+                            <a href="post.html" class="read-more">Read More <i class="fas fa-chevron-right"></i></a>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Author Intro -->
+        <section class="section glass">
+            <div class="container author-intro">
+                <div class="author-layout">
+                    <div class="author-image">
+                        <img src="assets/images/author.png" alt="Author">
+                    </div>
+                    <div class="author-bio">
+                        <span class="badge">Meet the Author</span>
+                        <h2>Hey, I'm John Doe</h2>
+                        <p>I'm a passionate frontend developer and UI designer dedicated to building beautiful,
+                            functional websites. I share my journey and what I learn along the way right here.</p>
+                        <div class="author-socials">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="index.html" class="logo text-gradient">DaqarLab</a>
+                <p class="copyright">© 2026 DaqarLab. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

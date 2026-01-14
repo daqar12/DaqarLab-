@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaqarLab | Mastering CSS Grid</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .post-header {
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+
+        .post-header h1 {
+            font-size: 3.5rem;
+            max-width: 800px;
+            margin: 0 auto 1.5rem;
+        }
+
+        .post-meta-large {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+
+        .post-hero-img {
+            width: 100%;
+            height: 500px;
+            border-radius: var(--radius);
+            object-fit: cover;
+            margin-bottom: 4rem;
+        }
+
+        .post-content {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.15rem;
+            line-height: 1.8;
+        }
+
+        .post-content p {
+            margin-bottom: 1.5rem;
+        }
+
+        .post-content h2 {
+            margin: 3rem 0 1.5rem;
+        }
+
+        .comment-section {
+            max-width: 800px;
+            margin: 6rem auto;
+            padding-top: 4rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .comment-form {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            margin-bottom: 3rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            background: var(--bg-body);
+            color: var(--text-main);
+        }
+
+        .comment-item {
+            margin-bottom: 2rem;
+            display: flex;
+            gap: 1rem;
+        }
+
+        .comment-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary);
+            flex-shrink: 0;
+        }
+
+        .comment-body {
+            background: var(--bg-card);
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            flex-grow: 1;
+        }
+
+        .comment-body h4 {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="glass">
+        <div class="container nav-content">
+            <a href="index.html" class="logo text-gradient">DaqarLab</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="nav-actions">
+                <button class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <article>
+            <header class="post-header">
+                <span class="badge">Web Design</span>
+                <h1>Mastering CSS Grid: The Ultimate Guide</h1>
+                <div class="post-meta-large">
+                    <span><i class="far fa-user"></i> John Doe</span>
+                    <span><i class="far fa-calendar"></i> Jan 12, 2026</span>
+                    <span><i class="far fa-clock"></i> 5 min read</span>
+                </div>
+            </header>
+
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=1200"
+                alt="Hero Image" class="post-hero-img">
+
+            <div class="post-content">
+                <p>CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-dimensional system,
+                    meaning it can handle both columns and rows, unlike flexbox which is largely a 1-dimensional system.
+                </p>
+
+                <h2>Getting Started</h2>
+                <p>To get started you have to define a container element as a grid with display: grid, set the column
+                    and row sizes with grid-template-columns and grid-template-rows, and then place its child elements
+                    into the grid with grid-column and grid-row.</p>
+
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+                    aliquip ex ea commodo consequat.</p>
+
+                <h2>Terminology</h2>
+                <p>Before diving into the concepts of Grid, it's important to understand the terminology. Since the
+                    terms are all somewhat similar, it's easy to confuse them with one another if you don't first
+                    memorize their meanings defined by the Grid specification.</p>
+            </div>
+
+            <section class="comment-section">
+                <h3>Comments (2)</h3>
+                <div class="comment-form">
+                    <h4>Leave a Reply</h4>
+                    <form>
+                        <div class="form-group">
+                            <label>Comment</label>
+                            <textarea rows="4" placeholder="Your message..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your Name">
+                        </div>
+                        <button type="button" class="btn btn-primary">Post Comment</button>
+                    </form>
+                </div>
+
+                <div class="comment-list">
+                    <div class="comment-item">
+                        <div class="comment-avatar"></div>
+                        <div class="comment-body">
+                            <h4>Sarah Jenkins</h4>
+                            <p>Great article! I've been struggling with CSS Grid for a while, but this explanation made
+                                it so much clearer.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="index.html" class="logo text-gradient">DaqarLab</a>
+                <p class="copyright">© 2026 DaqarLab. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
